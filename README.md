@@ -1,3 +1,3 @@
-# forma2z
+# Sing-Up-Form
 practice project
-Live Link: https://dpsakil.github.io/forma2z/
+Live Link: https://md-sakil352.github.io/Sing-Up-Form/
